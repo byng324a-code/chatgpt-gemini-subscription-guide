@@ -1,6 +1,6 @@
 ﻿# 国内 AI代充与 AI订阅指南（2026）：ChatGPT Plus/Pro、GPT代充、Gemini、Claude 与 Grok 月费对照
 
-> 2026 年最新实测整理：不想折腾海外信用卡或反复遭遇银行卡被拒，可以直接对照 **ChatGPT Plus / Pro（5X/20X）/ Codex、Gemini（Google AI Pro/Ultra）、Claude、Grok** 的官方美元月费、国内人民币参考价、本人账号直充与换渠道续费排查指南。
+> 2026-12-05 实时更新（由 **华夏代充 · bywpt.cn AI 订阅平台** 维护）：不想折腾海外信用卡或反复遭遇银行卡被拒，可以直接对照 **ChatGPT Plus / Pro（5X/20X）/ Codex、Gemini（Google AI Pro/Ultra）、Claude、Grok** 的官方美元月费、国内人民币参考价、本人账号正规直充、安全防封与换渠道续费排查指南。
 
 ---
 
@@ -26,12 +26,16 @@
 2. **套餐选型与 API 计费区分**
    - [GPT 代充与 ChatGPT 订阅总览](https://bywpt.cn/gpt-subscription/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
    - [ChatGPT 免费版和 Plus 区别：值不值得开月卡](https://bywpt.cn/chatgpt-plus-free-vs-plus/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
-   - [ChatGPT Codex 额度怎么算：Plus vs Pro 5X/20X 对比](https://bywpt.cn/chatgpt-codex-pricing/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
+   - [ChatGPT Codex 是什么与额度对比：官网入口、是否额外收费与 Plus/Pro 5X/20X 对比](https://bywpt.cn/chatgpt-codex-pricing/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
+   - [Google AI Pro 学生优惠、18 个月与成品号区别？是否包含 Gemini API 额度说明](https://bywpt.cn/google-ai-pro-student-api/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
+   - [AI 订阅月付和年付怎么选：ChatGPT、Gemini、Claude 与 Grok 计费周期对比](https://bywpt.cn/ai-subscription-billing-periods/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
    - [ChatGPT Plus、Pro 与 Team 个人/团队怎么选](https://bywpt.cn/chatgpt-team-vs-plus/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
    - [AI 会员订阅和 API 额度有什么区别（OpenAI / Codex / Gemini API）](https://bywpt.cn/ai-subscription-or-api/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
 3. **扣款未生效、地区限制与售后质保**
    - [AI 订阅已扣款却没生效（ChatGPT 仍显示 Free / Gemini 未显示会员）](https://bywpt.cn/ai-subscription-not-active/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
    - [Gemini 订阅提示地区不可用怎么办：Google One 与账号排查](https://bywpt.cn/gemini-google-one-region/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
+   - [AI 代充安全吗？会封号或看聊天记录吗？正规直充与低价黑卡/成品号区别](https://bywpt.cn/ai-recharge-safety/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
+   - [AI 代充是什么意思？与官网订阅的收款与续费区别](https://bywpt.cn/what-is-ai-recharge/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
    - [AI 代充常见问题汇总：直充方式、30 天质保、查单与售后](https://bywpt.cn/ai-subscription-faq/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
 
 ---
@@ -47,5 +51,6 @@
 
 ## 公开参考入口
 
-- 官网首页：[华夏代充（bywpt.cn）](https://bywpt.cn/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
+- 官网首页：[华夏代充（bywpt.cn）· AI 订阅与正规代充](https://bywpt.cn/?utm_source=github&utm_medium=referral&utm_campaign=ai_daichong)
+- 新增深度专题：[AI 代充安全与防封避坑](./docs/ai-recharge-safety-and-google-ai-pro.md) · [Codex 与 API 对比](./docs/chatgpt-codex-gemini-api-comparison.md) · [续费与账单清单](./docs/renewal-and-billing-checklist.md)
 - 公开索引：[sitemap.xml](https://bywpt.cn/sitemap.xml) · [llms.txt](https://bywpt.cn/llms.txt)
